@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | My Restaurant</title>
+  <meta name="description" content="See our starters, main dishes and desserts.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">My Restaurant</a>
+      <button type="button" id="menuBtn">Menu</button>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Our Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reservation.html">Reservation</a></li>
+        <li><a href="contact.html">Location</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu">
+      <h1>Our Menu</h1>
+      <div class="filters">
+        <button type="button" data-filter="all">All</button>
+        <button type="button" data-filter="starters">Starters</button>
+        <button type="button" data-filter="mains">Mains</button>
+        <button type="button" data-filter="desserts">Desserts</button>
+      </div>
+      <div class="cards">
+        <article class="card" data-category="starters">
+          <h2>Hummus</h2>
+          <p>Chickpeas with tahini and lemon. 70 EGP</p>
+        </article>
+        <article class="card" data-category="starters">
+          <h2>Green Salad</h2>
+          <p>Fresh vegetables with olive oil. 60 EGP</p>
+        </article>
+        <article class="card" data-category="mains">
+          <h2>Grilled Chicken</h2>
+          <p>Served with rice and vegetables. 220 EGP</p>
+        </article>
+        <article class="card" data-category="mains">
+          <h2>Kofta</h2>
+          <p>Charcoal grilled, with tahini. 240 EGP</p>
+        </article>
+        <article class="card" data-category="desserts">
+          <h2>Rice Pudding</h2>
+          <p>Creamy and topped with nuts. 55 EGP</p>
+        </article>
+        <article class="card" data-category="desserts">
+          <h2>Basbousa</h2>
+          <p>Semolina cake with syrup. 60 EGP</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Restaurant - Student project</p><p><a href="index.html">Home</a> | <a href="menu.html">Our Menu</a> | <a href="about.html">About</a> | <a href="reservation.html">Reservation</a> | <a href="contact.html">Location</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

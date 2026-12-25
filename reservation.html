@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservation | My Restaurant</title>
+  <meta name="description" content="Book a table at our restaurant.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">My Restaurant</a>
+      <button type="button" id="menuBtn">Menu</button>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Our Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reservation.html" class="active">Reservation</a></li>
+        <li><a href="contact.html">Location</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="booking">
+      <h1>Book a Table</h1>
+      <form id="bookingForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+        <small class="error" id="nameError"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <small class="error" id="emailError"></small>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" required>
+        <small class="error" id="phoneError"></small>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+        <small class="error" id="dateError"></small>
+
+        <label for="guests">Guests (1 to 12)</label>
+        <input type="number" id="guests" required>
+        <small class="error" id="guestsError"></small>
+
+        <button type="submit">Reserve</button>
+        <p id="success"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Restaurant - Student project</p><p><a href="index.html">Home</a> | <a href="menu.html">Our Menu</a> | <a href="about.html">About</a> | <a href="reservation.html">Reservation</a> | <a href="contact.html">Location</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
